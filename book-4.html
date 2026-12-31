@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>The Alchemist - BookHive</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/books.css" />
+        <link rel="stylesheet" href="css/book.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        />
+        <link rel="stylesheet" href="css/theme.css" />
+        <link rel="stylesheet" href="css/tailwind.css" />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">📚 BookHive</a></h1>
+                <details class="menu"><summary aria-label="Menu">☰</summary></details>
+                <nav class="nav-links" id="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="books.html" class="active">Books</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">
+                        🛒 Cart
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-link">Login</a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="book-page">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span class="sep">›</span>
+                <a href="books.html">Books</a>
+                <span class="sep">›</span>
+                <span class="current" id="crumb-title">The Alchemist</span>
+            </nav>
+
+            <section class="book-detail" id="book-detail">
+                <div class="book-cover">
+                    <div class="book-img"><img src="images/books/alchemist.jpg" alt="The Alchemist" /></div>
+                </div>
+
+                <div class="book-info">
+                    <h2 id="detail-title">The Alchemist</h2>
+                    <p class="by">
+                        by
+                        <strong id="detail-author">Paulo Coelho</strong>
+                    </p>
+                    <p class="rating-line">⭐ 4.7 out of 5 (5,012 reviews)</p>
+                    <p class="price-line">
+                        <span class="price-now">₹349</span>
+                        <del>₹499</del>
+                        <span class="off">(30% off)</span>
+                    </p>
+
+                    <h3>Book Details</h3>
+                    <dl class="details">
+                        <dt>Category:</dt>
+                        <dd>Fiction</dd>
+                        <dt>Availability:</dt>
+                        <dd class="in-stock">✓ In Stock</dd>
+                    </dl>
+
+                    <div class="detail-actions"><a href="books.html" class="btn btn-outline">← Back to Books</a></div>
+                </div>
+            </section>
+
+            <section class="related">
+                <h2>You May Also Like</h2>
+                <div class="related-grid">
+                    <article class="book-card">
+                        <span class="discount">38% OFF</span>
+                        <a href="book.html" class="book-img">
+                            <img src="images/books/atomic-habits.jpg" alt="The Alchemist" />
+                        </a>
+                        <h3 class="book-title"><a href="book.html">The Alchemist</a></h3>
+                        <p class="book-author">Paulo Coelho</p>
+                        <p class="rating">⭐ 4.9 (8,430 reviews)</p>
+                        <p class="price">
+                            ₹499
+                            <del>₹799</del>
+                        </p>
+                        <a class="btn" href="book.html">View Details</a>
+                    </article>
+                    <article class="book-card">
+                        <span class="discount">40% OFF</span>
+                        <a href="book-2.html" class="book-img">
+                            <img src="images/books/wings-of-fire.jpg" alt="Wings of Fire" />
+                        </a>
+                        <h3 class="book-title"><a href="book-2.html">Wings of Fire</a></h3>
+                        <p class="book-author">A.P.J. Abdul Kalam</p>
+                        <p class="rating">⭐ 4.8 (3,430 reviews)</p>
+                        <p class="price">
+                            ₹299
+                            <del>₹499</del>
+                        </p>
+                        <a class="btn" href="book-2.html">View Details</a>
+                    </article>
+                    <article class="book-card">
+                        <span class="discount">29% OFF</span>
+                        <a href="book-3.html" class="book-img">
+                            <img src="images/books/7-effective.jpg" alt="The 7 Habits of Highly Effective People" />
+                        </a>
+                        <h3 class="book-title"><a href="book-3.html">The 7 Habits of Highly Effective People</a></h3>
+                        <p class="book-author">Stephen Covey</p>
+                        <p class="rating">⭐ 4.8 (9,530 reviews)</p>
+                        <p class="price">
+                            ₹499
+                            <del>₹699</del>
+                        </p>
+                        <a class="btn" href="book-3.html">View Details</a>
+                    </article>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div>
+                        <h4>📚 BookHive</h4>
+                        <p>India's favorite online bookstore.</p>
+                    </div>
+                    <div>
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="books.html">All Books</a></li>
+                            <li><a href="about.html">About</a></li>
+                            <li><a href="contact.html">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4>Connect</h4>
+                        <ul>
+                            <li><a href="#">Facebook</a></li>
+                            <li><a href="#">Instagram</a></li>
+                            <li><a href="#">Twitter</a></li>
+                        </ul>
+                    </div>
+                </div>
+                <p class="copyright">&copy; 2026 BookHive. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>

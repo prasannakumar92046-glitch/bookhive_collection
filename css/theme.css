@@ -1,0 +1,276 @@
+/* futuristic theme, loaded after the base styles */
+:root{
+    --primary:#7c5cff;
+    --primary-dark:#5b3df0;
+    --cyan:#38e1ff;
+    --bg:#090b1f;
+    --card:#12163a;
+    --text:#e8eaff;
+    --muted:#a3a9d6;
+    --border:#2c3270;
+    --radius:14px;
+    --shadow:0 0 0 1px #2c3270,0 10px 30px #0006;
+    color-scheme:dark
+}
+
+body{
+    font-family:"Space Grotesk",sans-serif;
+    background:linear-gradient(#7c5cff12 1px,transparent 1px) 0 0/44px 44px,linear-gradient(90deg,#7c5cff12 1px,transparent 1px) 0 0/44px 44px,var(--bg)
+}
+
+h1,
+h2,
+h3,
+h4{
+    font-family:"Chakra Petch",sans-serif
+}
+
+.navbar{
+    background:#090b1fd9;
+    backdrop-filter:blur(12px)
+}
+
+.logo,
+.price,
+.stat strong,
+.content-box h3,
+.form-links a,
+.text-link,
+.book-info h2,
+.book-info h3,
+.price-now,
+.related h2,
+.related .book-title,
+.related .price{
+    color:var(--cyan)
+}
+
+.nav-links a:hover,
+.nav-links a.active,
+.category-card:hover,
+.stat,
+.cart-table th,
+.qty button,
+.btn-light:hover{
+    background:#242a66;
+    color:var(--text)
+}
+
+.book-card,
+.category-card,
+.glass,
+.form-wrap,
+.content-box,
+.info-box,
+.filters,
+.cart-table,
+.summary,
+.empty-cart,
+.book-cover{
+    background:#12163ae6;
+    border:1px solid var(--border)
+}
+
+.book-card:hover,
+.category-card:hover{
+    border-color:var(--cyan);
+    box-shadow:0 0 24px #38e1ff40
+}
+
+.glass{
+    border-radius:var(--radius)
+}
+
+.btn{
+    box-shadow:0 0 18px #7c5cff66
+}
+
+.btn-outline{
+    color:var(--cyan);
+    border-color:var(--cyan)
+}
+
+.btn-danger{
+    background:var(--danger)
+}
+
+.rating{
+    color:#fbbf24
+}
+
+.hero{
+    background:radial-gradient(circle at 75% 45%,#7c5cff55,transparent 55%);
+    padding:72px 0;
+    overflow:hidden
+}
+
+.hero h2{
+    font-size:clamp(2.2rem,5vw,3.8rem);
+    line-height:1.1
+}
+
+.page-header{
+    background:radial-gradient(circle at 50% 0,#7c5cff77,transparent 70%)
+}
+
+.shelf{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    perspective:900px;
+    min-height:300px
+}
+
+.shelf img{
+    width:31%;
+    max-width:180px;
+    aspect-ratio:2/3;
+    object-fit:contain;
+    background:#fff;
+    border-radius:8px;
+    box-shadow:0 0 30px #38e1ff66;
+    transform:rotateY(24deg)
+}
+
+.shelf img:nth-child(2){
+    max-width:220px;
+    width:38%;
+    z-index:1;
+    transform:translateY(-16px);
+    margin:0 -10px
+}
+
+.shelf img:nth-child(3){
+    transform:rotateY(-24deg)
+}
+
+.cta{
+    border-radius:24px;
+    background:linear-gradient(120deg,#4a2fd0,#0f7490)
+}
+
+.cta .btn-light,
+.cta .btn-light:hover{
+    background:#fff;
+    color:#2a1a80
+}
+
+.footer{
+    background:#060716;
+    border-top:1px solid var(--border)
+}
+
+.menu{
+    background:none;
+    color:var(--text)
+}
+
+@media(max-width:860px){
+    .navbar .container{
+        flex-wrap:nowrap
+    }
+    .menu{
+        display:block
+    }
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:66px;
+        left:0;
+        right:0;
+        flex-direction:column;
+        padding:12px;
+        background:#090b1f
+    }
+    .menu[open] ~ .nav-links{
+        display:flex
+    }
+}
+
+/* form fields: dark background, readable text, comfortable size */
+input:not([type=checkbox]),
+select,
+textarea,
+.contact-layout input,
+.contact-layout select,
+.contact-layout textarea{
+    background:#1b2052;
+    color:var(--text);
+    border:2px solid #4a52a8;
+    border-radius:10px;
+    font:inherit
+}
+
+.form-group input:not([type=checkbox]),
+.form-group select{
+    min-height:56px;
+    padding:14px 18px;
+    font-size:1.1rem
+}
+
+.form-group textarea{
+    padding:16px 18px
+}
+
+.form-group .password-field input{
+    padding-right:52px
+}
+
+input::placeholder,
+textarea::placeholder{
+    color:#a3a9d6;
+    opacity:1
+}
+
+select option{
+    background:#12163a;
+    color:#e8eaff
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.contact-layout input:focus,
+.contact-layout select:focus,
+.contact-layout textarea:focus{
+    border-color:var(--cyan)
+}
+
+.menu{
+    display:none;
+    font-size:1.6rem
+}
+
+.menu summary{
+    list-style:none;
+    cursor:pointer;
+    padding:4px 8px
+}
+
+.menu summary::-webkit-details-marker{
+    display:none
+}
+
+@media(max-width:860px){
+    .menu{
+        display:block
+    }
+}
+
+.breadcrumb{
+    flex-wrap:wrap
+}
+
+.book-page h2,
+.book-page .breadcrumb span{
+    overflow-wrap:anywhere
+}
+
+.book-detail > *,
+.related-grid > *{
+    min-width:0
+}
+
+.book-info .by strong{
+    color:var(--text)
+}

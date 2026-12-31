@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Login - BookHive</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        />
+        <link rel="stylesheet" href="css/theme.css" />
+        <link rel="stylesheet" href="css/tailwind.css" />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">📚 BookHive</a></h1>
+                <details class="menu"><summary aria-label="Menu">☰</summary></details>
+                <nav class="nav-links" id="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="books.html">Books</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">
+                        🛒 Cart
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-link">Login</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="container">
+                <div class="form-wrap">
+                    <h2>Welcome Back!</h2>
+                    <p class="subtitle">Login to your BookHive account</p>
+                    <form id="login-form" method="dialog">
+                        <div class="form-group">
+                            <label for="login-email">Email Address *</label>
+                            <input type="email" id="login-email" name="email" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="login-password">Password *</label>
+                            <div class="password-field">
+                                <input type="password" id="login-password" name="password" required />
+                            </div>
+                        </div>
+                        <label class="check">
+                            <input type="checkbox" name="remember" />
+                            Remember me
+                        </label>
+                        <button type="submit" class="btn btn-block">Login</button>
+                        <p class="form-links">Demo only: this form does not send anything.</p>
+                        <p class="form-links"><a href="#">Forgot password?</a></p>
+                    </form>
+                    <p class="form-links">
+                        Don't have an account?
+                        <a href="signup.html">Sign up here</a>
+                    </p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <h4>📚 BookHive</h4>
+                <p>India's favorite online bookstore.</p>
+                <p class="copyright">&copy; 2026 BookHive. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>

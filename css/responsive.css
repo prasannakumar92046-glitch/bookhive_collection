@@ -1,0 +1,53 @@
+/* ===== BookHive - responsive styles ===== */
+/* responsive */
+@media(max-width:900px){
+    .footer-grid{
+        grid-template-columns:1fr 1fr
+    }
+    .contact-layout,
+    .cart-layout,
+    .book-detail{
+        grid-template-columns:1fr
+    }
+}
+
+@media(max-width:700px){
+    .menu-toggle{
+        display:block
+    }
+    .nav-links{
+        display:none;
+        position:absolute;
+        top:66px;
+        left:0;
+        right:0;
+        background:#fff;
+        flex-direction:column;
+        padding:12px;
+        box-shadow:var(--shadow)
+    }
+    .menu-checkbox:checked ~ .nav-links{
+        display:flex
+    }
+    .hero h2{
+        font-size:2rem
+    }
+    .footer-grid{
+        grid-template-columns:1fr
+    }
+    .form-wrap,
+    .content-box{
+        padding:24px
+    }
+    .cart-table{
+        display:block;
+        overflow-x:auto
+    }
+}
+
+@media(prefers-reduced-motion:reduce){
+    *{
+        transition:none!important;
+        scroll-behavior:auto!important
+    }
+}

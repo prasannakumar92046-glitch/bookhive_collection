@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sign Up - BookHive</title>
+        <link rel="stylesheet" href="css/style.css" />
+        <link rel="stylesheet" href="css/responsive.css" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap"
+        />
+        <link rel="stylesheet" href="css/theme.css" />
+        <link rel="stylesheet" href="css/tailwind.css" />
+    </head>
+    <body>
+        <header class="navbar">
+            <div class="container">
+                <h1 class="logo"><a href="index.html">📚 BookHive</a></h1>
+                <details class="menu"><summary aria-label="Menu">☰</summary></details>
+                <nav class="nav-links" id="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="books.html">Books</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="cart.html">
+                        🛒 Cart
+                        <span class="cart-count" id="cart-count">0</span>
+                    </a>
+                    <a href="login.html" class="login-link">Login</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="container">
+                <div class="form-wrap">
+                    <h2>Create Your Account</h2>
+                    <p class="subtitle">Join thousands of book lovers on BookHive</p>
+                    <form id="signup-form" method="dialog">
+                        <div class="form-group">
+                            <label for="fullname">Full Name *</label>
+                            <input type="text" id="fullname" name="fullname" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-email">Email Address *</label>
+                            <input type="email" id="signup-email" name="email" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" />
+                        </div>
+                        <div class="form-group">
+                            <label for="signup-password">Password *</label>
+                            <div class="password-field">
+                                <input type="password" id="signup-password" name="password" minlength="8" required />
+                            </div>
+                            <p class="hint">Must be at least 8 characters</p>
+                        </div>
+                        <div class="form-group">
+                            <label for="confirm-password">Confirm Password *</label>
+                            <input type="password" id="confirm-password" name="confirm" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="city">City</label>
+                            <select id="city" name="city">
+                                <option value="">-- Select your city --</option>
+                                <option>Bengaluru</option>
+                                <option>Mumbai</option>
+                                <option>Delhi</option>
+                                <option>Hyderabad</option>
+                                <option>Chennai</option>
+                                <option>Pune</option>
+                                <option>Kolkata</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>I'm interested in:</label>
+                            <div class="checks">
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="Fiction" />
+                                    Fiction
+                                </label>
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="Biography" />
+                                    Biography
+                                </label>
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="Self-Help" />
+                                    Self-Help
+                                </label>
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="Business" />
+                                    Business
+                                </label>
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="History" />
+                                    History
+                                </label>
+                                <label class="check">
+                                    <input type="checkbox" name="interests" value="Children's" />
+                                    Children's
+                                </label>
+                            </div>
+                        </div>
+                        <label class="check">
+                            <input type="checkbox" name="terms" required />
+                            I agree to the Terms and Conditions *
+                        </label>
+                        <label class="check">
+                            <input type="checkbox" name="newsletter" />
+                            Subscribe to weekly book recommendations
+                        </label>
+                        <button type="submit" class="btn btn-block">Create Account</button>
+                        <p class="form-links">Demo only: this form does not send anything.</p>
+                    </form>
+                    <p class="form-links">
+                        Already have an account?
+                        <a href="login.html">Login here</a>
+                    </p>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <div class="container">
+                <h4>📚 BookHive</h4>
+                <p>India's favorite online bookstore.</p>
+                <p class="copyright">&copy; 2026 BookHive. All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>

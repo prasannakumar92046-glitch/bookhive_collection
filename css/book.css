@@ -1,0 +1,242 @@
+/* ===== BookHive - single book page only ===== */
+.book-page{
+    max-width:1440px;
+    margin:0 auto;
+    padding:0 20px 70px
+}
+
+/* breadcrumb: Home › Books › Title */
+.breadcrumb{
+    display:flex;
+    align-items:center;
+    gap:22px;
+    margin:40px 0 36px;
+    font-size:1.2rem;
+    font-weight:500
+}
+
+.breadcrumb a:hover{
+    color:var(--primary)
+}
+
+.breadcrumb .sep{
+    color:var(--muted)
+}
+
+.breadcrumb .current{
+    color:var(--muted);
+    font-weight:400
+}
+
+/* top part: cover card on the left, info on the right */
+.book-detail{
+    display:grid;
+    grid-template-columns:460px 1fr;
+    gap:60px;
+    align-items:start;
+    margin-bottom:90px
+}
+
+.book-cover{
+    background:#fff;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:var(--shadow)
+}
+
+.book-cover .book-img{
+    height:605px;
+    margin:0;
+    font-size:7rem;
+    border-radius:6px
+}
+
+.book-cover .book-img img{
+    object-fit:contain;
+    background:#fff
+}
+
+.book-info h2{
+    font-size:3rem;
+    line-height:1.15;
+    color:var(--primary);
+    margin:6px 0 20px
+}
+
+.by{
+    font-size:1.3rem;
+    color:var(--muted);
+    margin-bottom:22px
+}
+
+.by strong{
+    color:#475569;
+    font-weight:600
+}
+
+.rating-line{
+    font-size:1.2rem;
+    font-weight:600;
+    color:var(--accent);
+    margin-bottom:26px
+}
+
+.price-line{
+    display:flex;
+    align-items:baseline;
+    gap:12px;
+    margin-bottom:30px
+}
+
+.price-now{
+    font-size:2.8rem;
+    font-weight:700;
+    color:var(--primary)
+}
+
+.price-line del,
+.price-line .off{
+    font-size:1.2rem;
+    color:var(--muted)
+}
+
+.book-desc{
+    font-size:1.2rem;
+    line-height:1.8;
+    margin-bottom:34px
+}
+
+.book-info h3{
+    font-size:1.6rem;
+    color:var(--primary);
+    margin-bottom:18px
+}
+
+/* Book Details list (label + value) */
+.details{
+    display:grid;
+    grid-template-columns:142px 1fr;
+    row-gap:12px;
+    font-size:1.2rem;
+    margin-bottom:36px
+}
+
+.details dt{
+    color:var(--muted);
+    font-weight:500
+}
+
+.details dd{
+    margin:0
+}
+
+.details .in-stock{
+    color:var(--success)
+}
+
+.detail-actions{
+    display:flex;
+    align-items:center;
+    gap:16px;
+    flex-wrap:wrap
+}
+
+/* You May Also Like */
+.related h2{
+    text-align:center;
+    font-size:3.4rem;
+    color:var(--primary);
+    margin-bottom:60px
+}
+
+.related-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:40px
+}
+
+.related .book-card{
+    padding:30px;
+    text-align:center;
+    border-radius:12px
+}
+
+.related .discount{
+    top:10px;
+    left:8px;
+    background:#2e7d32;
+    border-radius:6px;
+    padding:8px 14px;
+    font-size:1rem
+}
+
+.related .book-img{
+    height:350px;
+    margin-bottom:24px;
+    font-size:5rem
+}
+
+.related .book-title{
+    font-size:1.5rem;
+    color:var(--primary);
+    margin-bottom:18px
+}
+
+.related .book-author{
+    font-style:italic;
+    font-size:1.1rem;
+    margin-bottom:10px
+}
+
+.related .rating{
+    font-size:1.15rem;
+    font-weight:600;
+    color:var(--accent);
+    margin-bottom:22px
+}
+
+.related .price{
+    font-size:2rem;
+    color:var(--primary);
+    margin:auto 0 24px
+}
+
+.related .price del{
+    font-size:1.1rem
+}
+
+.related .btn{
+    padding:16px;
+    font-size:1.1rem;
+    border-radius:8px
+}
+
+/* small screens */
+@media(max-width:1000px){
+    .book-detail{
+        grid-template-columns:1fr;
+        gap:36px
+    }
+    .book-cover{
+        max-width:460px
+    }
+    .related-grid{
+        grid-template-columns:1fr 1fr
+    }
+}
+
+@media(max-width:700px){
+    .book-info h2,
+    .related h2{
+        font-size:2.2rem
+    }
+    .book-cover .book-img{
+        height:420px
+    }
+    .related-grid{
+        grid-template-columns:1fr
+    }
+    .details{
+        grid-template-columns:120px 1fr
+    }
+}
